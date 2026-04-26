@@ -110,4 +110,4 @@ A simple web interface is included to test the model visually.
 
 Run the API and open:
 
-http://127.0.0.1:8000/ui# Telco-Customer-Churn-YZTA
+http://127.0.0.1:8000/ui
